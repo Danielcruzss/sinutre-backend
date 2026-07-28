@@ -9,12 +9,11 @@ function required(name: string): string {
 }
 
 export const env = {
-  port: Number(process.env.PORT ?? 3333),
-  jwtSecret: required('JWT_SECRET'),
-  frontendUrl: process.env.FRONTEND_URL ?? 'http://localhost:5173',
   github: {
     clientId: required('GITHUB_CLIENT_ID'),
     clientSecret: required('GITHUB_CLIENT_SECRET'),
-    callbackUrl: required('GITHUB_CALLBACK_URL'),
+    callbackUrl: process.env.GITHUB_CALLBACK_URL || 'https://sinutre-backend-production-6873.up.railway.app/auth/github/callback',
   },
+  frontendUrl: process.env.FRONTEND_URL || 'https://sinutre-frontend-m1l3qqv6h-dan-b804.vercel.app',
+  jwtSecret: required('JWT_SECRET'),
 };

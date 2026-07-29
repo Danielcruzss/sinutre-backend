@@ -14,6 +14,6 @@ export const env = {
     clientSecret: required('GITHUB_CLIENT_SECRET'),
     callbackUrl: process.env.GITHUB_CALLBACK_URL || 'https://sinutre-backend-production-6873.up.railway.app/auth/github/callback',
   },
-  frontendUrl: process.env.FRONTEND_URL || 'https://sinutre-frontend-m1l3qqv6h-dan-b804.vercel.app',
+  frontendUrl: process.env.FRONTEND_URL || 'https://sinutre-frontend-ten.vercel.app',
   jwtSecret: required('JWT_SECRET'),
 };
